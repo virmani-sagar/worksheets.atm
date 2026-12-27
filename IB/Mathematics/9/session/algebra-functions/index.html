@@ -1,0 +1,1079 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 9 IB Mathematics | Algebra & Functions</title>
+<style>
+:root {
+    --primary: #1756a9;
+    --primary-dark: #103d79;
+    --light: #eef5ff;
+    --text: #263449;
+    --muted: #64748b;
+    --border: #dce5ef;
+    --bg: #f5f7fb;
+    --green: #16835d;
+    --orange: #d97706;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+}
+header {
+    background: linear-gradient(120deg, #103d79, #2468bb);
+    color: white;
+    padding: 55px 22px;
+}
+.hero, main, footer {
+    max-width: 1050px;
+    margin: auto;
+}
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: .85;
+}
+h1 { font-size: clamp(30px, 5vw, 45px); line-height: 1.2; margin: 12px 0; }
+header p { max-width: 650px; color: #e4edff; }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+.meta span {
+    background: #ffffff1c;
+    border: 1px solid #ffffff40;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 12px max(18px, calc((100% - 1050px)/2));
+}
+nav a {
+    display: inline-block;
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 7px 12px;
+}
+nav a:hover { background: var(--light); border-radius: 5px; }
+main { padding: 28px 18px 65px; }
+section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px;
+    margin: 23px 0;
+    scroll-margin-top: 75px;
+}
+h2 { color: var(--primary-dark); font-size: 25px; margin-top: 0; }
+h3 { color: var(--primary); font-size: 18px; margin-top: 27px; }
+h4 { margin-bottom: 7px; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 23px; }
+li { margin: 6px 0; }
+.formula {
+    background: #f0f5fc;
+    border-left: 4px solid var(--primary);
+    border-radius: 5px;
+    padding: 15px 18px;
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    overflow-x: auto;
+}
+.example {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px;
+    margin: 15px 0;
+}
+.example-title {
+    color: var(--green);
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+}
+.answer {
+    color: var(--green);
+    font-weight: bold;
+}
+.tip, .warning, .real {
+    padding: 15px;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+.tip { background: #edf6ff; border-left: 4px solid #3686cf; }
+.warning { background: #fff6e8; border-left: 4px solid var(--orange); }
+.real { background: #eaf7f0; border-left: 4px solid var(--green); }
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+    font-size: 14px;
+}
+th, td {
+    padding: 11px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+th { background: #eff4fb; color: var(--primary-dark); }
+.calculator {
+    background: #f7f9fd;
+    border: 1px solid var(--border);
+    padding: 19px;
+    border-radius: 9px;
+    margin: 20px 0;
+}
+input {
+    padding: 11px;
+    width: 100%;
+    max-width: 230px;
+    border: 1px solid #bdcadb;
+    border-radius: 6px;
+    font-size: 15px;
+    margin: 5px 0 12px;
+}
+button {
+    background: var(--primary);
+    color: white;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+button:hover { background: var(--primary-dark); }
+.result {
+    font-weight: bold;
+    color: var(--green);
+    margin-top: 12px;
+}
+details {
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    margin: 12px 0;
+    padding: 12px 15px;
+}
+summary { cursor: pointer; color: var(--primary-dark); font-weight: bold; }
+.question { padding: 12px 0; border-bottom: 1px solid #edf0f4; }
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px 15px;
+    font-size: 13px;
+}
+.progress {
+    height: 5px;
+    background: #dce7f6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress span { display: block; height: 100%; width: 0; background: #3287d8; }
+@media(max-width:600px) {
+    section { padding: 18px; }
+    header { padding: 38px 20px; }
+    table { font-size: 12px; }
+    th, td { padding: 8px; }
+}
+@media print {
+    nav, button, .calculator { display: none !important; }
+    body { background: white; }
+    section { break-inside: avoid; border: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+    <div class="eyebrow">Mathematics | Grade 9 | IB MYP</div>
+    <h1>Algebra &<br>Basics of Functions</h1>
+    <p>
+        Understand how mathematics works in everyday life.
+        Learn algebra through practical situations, explore functions,
+        solve real-world problems and develop mathematical reasoning.
+    </p>
+    <div class="meta">
+        <span>Grade 9</span>
+        <span>IB MYP Mathematics</span>
+        <span>5 Learning Sessions</span>
+        <span>Practical Learning</span>
+    </div>
+</div>
+</header>
+
+<nav>
+<a href="#overview">Overview</a>
+<a href="#algebra">Algebra</a>
+<a href="#operations">Operations</a>
+<a href="#equations">Equations</a>
+<a href="#functions">Functions</a>
+<a href="#graphs">Graphs</a>
+<a href="#practice">Practice</a>
+<a href="#revision">Revision</a>
+</nav>
+
+<main>
+
+<section id="overview">
+<h2>Welcome to this unit!</h2>
+<p>
+Algebra and functions are not just topics in a mathematics textbook.
+They are used in shopping, banking, travel, business, technology,
+construction and everyday decision-making.
+</p>
+
+<div class="real">
+<strong>Think about this:</strong>
+Imagine you have ₹500. You purchase a notebook for ₹50 each.
+How much money will you have left after buying 1, 2, 3 or 5 notebooks?
+</div>
+
+<p>We can represent this situation mathematically:</p>
+<div class="formula">Money remaining = 500 - 50x</div>
+<p>Here, x represents the number of notebooks purchased.</p>
+
+<h3>What you will learn</h3>
+<ul>
+<li>Understand variables, constants and algebraic expressions.</li>
+<li>Simplify and expand algebraic expressions.</li>
+<li>Factorise simple algebraic expressions.</li>
+<li>Solve linear equations and inequalities.</li>
+<li>Understand functions, inputs and outputs.</li>
+<li>Calculate function values using function notation.</li>
+<li>Understand domain, range and linear graphs.</li>
+<li>Apply mathematical models to everyday situations.</li>
+</ul>
+</section>
+
+<section id="algebra">
+<h2>-1: Understanding Algebra</h2>
+
+<h3>1. What is algebra?</h3>
+<p>
+Algebra is a part of mathematics in which letters are used to represent
+numbers. These letters are called variables.
+</p>
+
+<div class="example">
+<div class="example-title">Everyday example: Shopping</div>
+Suppose one chocolate costs ₹20.
+If you purchase x chocolates, your total cost is:
+<div class="formula">Cost = 20x</div>
+If you buy 4 chocolates:
+<div class="formula">20 × 4 = ₹80</div>
+Here, x represents the number of chocolates.
+</div>
+
+<h3>2. Important algebraic terms</h3>
+<p>Consider this expression:</p>
+<div class="formula">5x + 3y - 7</div>
+<table>
+<tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>Variable</td><td>A letter representing a number</td><td>x, y</td></tr>
+<tr><td>Coefficient</td><td>The number multiplying a variable</td><td>5 in 5x</td></tr>
+<tr><td>Constant</td><td>A fixed numerical value</td><td>-7</td></tr>
+<tr><td>Term</td><td>A part separated by + or -</td><td>5x, 3y, -7</td></tr>
+<tr><td>Expression</td><td>A combination of numbers and variables</td><td>5x + 3y - 7</td></tr>
+</table>
+
+<h3>3. Like terms and unlike terms</h3>
+<p>
+Like terms contain the same variable raised to the same power.
+They can be added or subtracted.
+</p>
+
+<div class="example">
+<div class="example-title">Example 1</div>
+Simplify:
+<div class="formula">3x + 5x = 8x</div>
+You can think of this as 3 apples plus 5 apples equals 8 apples.
+</div>
+
+<div class="example">
+<div class="example-title">Example 2</div>
+Simplify:
+<div class="formula">7a + 4b - 2a + 3b</div>
+Group like terms:
+<div class="formula">(7a - 2a) + (4b + 3b)</div>
+<div class="answer">Answer: 5a + 7b</div>
+</div>
+
+<div class="warning">
+Remember: 3x + 4y cannot be simplified into 7xy or 7x.
+Different variables are unlike terms.
+</div>
+
+<h3>4. Substitution</h3>
+<p>Substitution means replacing a variable with a given number.</p>
+
+<div class="example">
+<div class="example-title">Practical example: Monthly savings</div>
+Suppose your monthly savings are represented by:
+<div class="formula">S = 500x + 200</div>
+where x represents the number of months and ₹200 is an initial amount.
+After 3 months:
+<div class="formula">S = 500(3) + 200</div>
+<div class="answer">S = ₹1,700</div>
+</div>
+
+<div class="example">
+<div class="example-title">Practice example</div>
+Evaluate:
+<div class="formula">2x² + 3x - 4</div>
+when x = 3.
+<div class="formula">
+= 2(3)² + 3(3) - 4<br>
+= 18 + 9 - 4<br>
+= 23
+</div>
+<div class="answer">Answer: 23</div>
+</div>
+</section>
+
+<section id="operations">
+<h2>-2: Algebraic Operations</h2>
+
+<h3>1. Adding and subtracting expressions</h3>
+<p>Group similar terms and perform the required operations.</p>
+
+<div class="example">
+Simplify:
+<div class="formula">(3x + 5) + (2x + 7)</div>
+= 3x + 2x + 5 + 7
+<div class="answer">= 5x + 12</div>
+</div>
+
+<div class="example">
+Simplify:
+<div class="formula">(5x + 8) - (2x + 3)</div>
+= 5x + 8 - 2x - 3
+<div class="answer">= 3x + 5</div>
+</div>
+
+<h3>2. Expansion of brackets</h3>
+<p>
+Expansion means multiplying the term outside the bracket by every
+term inside the bracket.
+</p>
+<div class="formula">a(b + c) = ab + ac</div>
+
+<div class="example">
+<div class="example-title">Practical example: Buying multiple items</div>
+A store sells a school kit containing a notebook costing ₹40
+and a pen costing ₹10.
+If you purchase x kits:
+<div class="formula">Total cost = x(40 + 10)</div>
+<div class="formula">= 40x + 10x = 50x</div>
+</div>
+
+<div class="example">
+Expand:
+<div class="formula">3(x + 5)</div>
+= 3 × x + 3 × 5
+<div class="answer">= 3x + 15</div>
+</div>
+
+<div class="example">
+Expand:
+<div class="formula">-2(3x - 4)</div>
+= -6x + 8
+<div class="answer">Answer: -6x + 8</div>
+</div>
+
+<h3>3. Multiplication of two brackets</h3>
+<div class="example">
+Expand:
+<div class="formula">(x + 2)(x + 3)</div>
+Multiply each term:
+<div class="formula">
+= x² + 3x + 2x + 6<br>
+= x² + 5x + 6
+</div>
+<div class="answer">Answer: x² + 5x + 6</div>
+</div>
+
+<h3>4. Factorisation</h3>
+<p>
+Factorisation is the reverse of expansion.
+It means expressing an algebraic expression as a product of factors.
+</p>
+
+<div class="example">
+Factorise:
+<div class="formula">6x + 12</div>
+Both terms are divisible by 6.
+<div class="formula">= 6(x + 2)</div>
+</div>
+
+<div class="example">
+Factorise:
+<div class="formula">x² + 5x + 6</div>
+Find two numbers whose product is 6 and sum is 5.
+Those numbers are 2 and 3.
+<div class="formula">= (x + 2)(x + 3)</div>
+</div>
+
+<h3>5. Important algebraic identities</h3>
+<table>
+<tr><th>Identity</th><th>Formula</th></tr>
+<tr><td>Square of sum</td><td>(a + b)² = a² + 2ab + b²</td></tr>
+<tr><td>Square of difference</td><td>(a - b)² = a² - 2ab + b²</td></tr>
+<tr><td>Difference of squares</td><td>a² - b² = (a - b)(a + b)</td></tr>
+</table>
+
+<div class="example">
+Expand:
+<div class="formula">(x + 4)²</div>
+= x² + 2(x)(4) + 4²
+<div class="answer">= x² + 8x + 16</div>
+</div>
+</section>
+
+<section id="equations">
+<h2>-3: Linear Equations and Inequalities</h2>
+
+<h3>1. Understanding equations</h3>
+<p>
+An equation is a mathematical statement that shows two expressions
+are equal.
+</p>
+
+<div class="real">
+<strong>Real-life example: Shopping budget</strong>
+You have ₹200. A shirt costs ₹120 and a pair of socks costs x.
+If you spend all ₹200:
+<div class="formula">120 + x = 200</div>
+Therefore:
+<div class="formula">x = 200 - 120 = ₹80</div>
+The socks cost ₹80.
+</div>
+
+<h3>2. Solving equations</h3>
+<div class="example">
+Solve:
+<div class="formula">3x + 5 = 20</div>
+Subtract 5 from both sides:
+<div class="formula">3x = 15</div>
+Divide both sides by 3:
+<div class="answer">x = 5</div>
+</div>
+
+<div class="example">
+Solve:
+<div class="formula">5x - 7 = 18</div>
+<div class="formula">
+5x = 18 + 7<br>
+5x = 25<br>
+x = 25 ÷ 5
+</div>
+<div class="answer">x = 5</div>
+</div>
+
+<h3>3. Variables on both sides</h3>
+<div class="example">
+Solve:
+<div class="formula">5x + 3 = 2x + 12</div>
+Move variable terms to one side:
+<div class="formula">
+5x - 2x = 12 - 3<br>
+3x = 9
+</div>
+<div class="answer">x = 3</div>
+</div>
+
+<h3>4. Inequalities</h3>
+<p>Inequalities compare values instead of stating that they are equal.</p>
+<table>
+<tr><th>Symbol</th><th>Meaning</th></tr>
+<tr><td>&gt;</td><td>Greater than</td></tr>
+<tr><td>&lt;</td><td>Less than</td></tr>
+<tr><td>≥</td><td>Greater than or equal to</td></tr>
+<tr><td>≤</td><td>Less than or equal to</td></tr>
+</table>
+
+<div class="example">
+A movie ticket costs ₹150. You have ₹500.
+How many tickets can you buy?
+<div class="formula">150x ≤ 500</div>
+Divide by 150:
+<div class="formula">x ≤ 3.33...</div>
+Since tickets must be whole numbers, you can buy at most 3 tickets.
+</div>
+
+<div class="warning">
+Important: When multiplying or dividing an inequality by a negative
+number, reverse the inequality sign.
+</div>
+<div class="formula">-2x &gt; 8  ⇒  x &lt; -4</div>
+
+<h3>5. Real-world application</h3>
+<div class="real">
+<strong>Taxi fare problem</strong>
+A taxi charges ₹50 as a fixed booking fee and ₹12 per kilometre.
+
+Let x = distance travelled.
+
+<div class="formula">Total fare = 50 + 12x</div>
+If the total fare is ₹170:
+<div class="formula">
+50 + 12x = 170<br>
+12x = 120<br>
+x = 10
+</div>
+<div class="answer">Distance travelled = 10 km</div>
+</div>
+</section>
+
+<section id="functions">
+<h2>-4: Introduction to Functions</h2>
+
+<h3>1. What is a function?</h3>
+<p>
+A function is a mathematical rule that assigns exactly one output
+to each permitted input.
+</p>
+
+<div class="real">
+<strong>Think of a vending machine.</strong>
+You select a product, enter the required payment and receive an item.
+A function works in a similar way: it takes an input, applies a rule
+and produces an output.
+</div>
+
+<div class="formula">f(x) = 2x + 1</div>
+
+<p>Suppose the input is 3:</p>
+<div class="formula">f(3) = 2(3) + 1 = 7</div>
+<p>The output is 7.</p>
+
+<h3>2. Understanding function notation</h3>
+<p>Consider:</p>
+<div class="formula">f(x) = 3x + 5</div>
+<ul>
+<li>f is the name of the function.</li>
+<li>x is the input.</li>
+<li>f(x) is the output.</li>
+<li>3x + 5 is the mathematical rule.</li>
+</ul>
+
+<div class="example">
+Find f(2):
+<div class="formula">
+f(2) = 3(2) + 5<br>
+= 6 + 5
+</div>
+<div class="answer">f(2) = 11</div>
+</div>
+
+<div class="example">
+Find f(4) when f(x) = x² - 3:
+<div class="formula">
+f(4) = 4² - 3<br>
+= 16 - 3
+</div>
+<div class="answer">f(4) = 13</div>
+</div>
+
+<h3>3. Interactive function calculator</h3>
+<div class="calculator">
+<strong>Try it yourself</strong>
+<p>Calculate the output of the function:</p>
+<div class="formula">f(x) = 3x + 5</div>
+<label for="functionInput">Enter an input value (x):</label><br>
+<input type="number" id="functionInput" value="2">
+<br>
+<button onclick="calculateFunction()">Calculate output</button>
+<div class="result" id="functionResult" aria-live="polite">
+Your result will appear here.
+</div>
+</div>
+
+<h3>4. Input and output tables</h3>
+<p>Given the function:</p>
+<div class="formula">f(x) = 2x + 1</div>
+
+<table>
+<tr><th>Input (x)</th><th>Calculation</th><th>Output</th></tr>
+<tr><td>0</td><td>2(0) + 1</td><td>1</td></tr>
+<tr><td>1</td><td>2(1) + 1</td><td>3</td></tr>
+<tr><td>2</td><td>2(2) + 1</td><td>5</td></tr>
+<tr><td>3</td><td>2(3) + 1</td><td>7</td></tr>
+<tr><td>4</td><td>2(4) + 1</td><td>9</td></tr>
+</table>
+
+<h3>5. Domain and range</h3>
+<p>
+Domain is the set of permitted input values.
+Range is the set of corresponding output values.
+</p>
+
+<div class="example">
+Consider:
+<div class="formula">f(x) = 2x + 1</div>
+Suppose the domain is {0, 1, 2, 3}.
+The corresponding range is {1, 3, 5, 7}.
+</div>
+
+<h3>6. Is every relationship a function?</h3>
+<p>
+For a relation to be a function, each input must have exactly one output.
+</p>
+
+<table>
+<tr><th>Input</th><th>Output</th><th>Function?</th></tr>
+<tr><td>1</td><td>3</td><td>Yes</td></tr>
+<tr><td>2</td><td>5</td><td>Yes</td></tr>
+<tr><td>3</td><td>7</td><td>Yes</td></tr>
+</table>
+
+<p>Now consider:</p>
+<table>
+<tr><th>Input</th><th>Output</th></tr>
+<tr><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>5</td></tr>
+<tr><td>2</td><td>7</td></tr>
+</table>
+<div class="warning">
+This is not a function because input 1 has two different outputs.
+</div>
+</section>
+
+<section id="graphs">
+<h2>-5: Linear Functions and Graphs</h2>
+
+<h3>1. What is a linear function?</h3>
+<p>
+A linear function is a function whose graph is a straight line.
+Its general equation is:
+</p>
+<div class="formula">y = mx + c</div>
+
+<table>
+<tr><th>Symbol</th><th>Meaning</th></tr>
+<tr><td>m</td><td>Gradient or slope</td></tr>
+<tr><td>c</td><td>Y-intercept</td></tr>
+<tr><td>x</td><td>Independent variable</td></tr>
+<tr><td>y</td><td>Dependent variable</td></tr>
+</table>
+
+<h3>2. Understanding gradient</h3>
+<p>
+Gradient tells us how steep a line is. It measures how much y changes
+when x increases by one unit.
+</p>
+<div class="formula">Gradient = Change in y / Change in x</div>
+
+<div class="example">
+Find the gradient between:
+<div class="formula">A(2, 3), B(4, 7)</div>
+<div class="formula">
+m = (7 - 3) / (4 - 2)<br>
+m = 4 / 2
+</div>
+<div class="answer">Gradient = 2</div>
+</div>
+
+<h3>3. Understanding the y-intercept</h3>
+<p>
+The y-intercept is the point at which the line crosses the y-axis.
+</p>
+<div class="example">
+Given:
+<div class="formula">y = 3x + 4</div>
+Gradient = 3<br>
+Y-intercept = 4<br>
+The line crosses the y-axis at (0, 4).
+</div>
+
+<h3>4. Drawing a linear graph</h3>
+<p>Draw the graph of:</p>
+<div class="formula">y = 2x + 1</div>
+<p>Complete the table:</p>
+<table>
+<tr><th>x</th><th>y = 2x + 1</th></tr>
+<tr><td>-2</td><td>-3</td></tr>
+<tr><td>-1</td><td>-1</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>3</td></tr>
+<tr><td>2</td><td>5</td></tr>
+</table>
+
+<canvas id="graph" width="700" height="380"
+style="width:100%;max-width:700px;border:1px solid #dce5ef;border-radius:8px;background:white">
+</canvas>
+
+<p class="tip">
+Notice that all the points lie on a straight line. This is the visual
+representation of a linear function.
+</p>
+
+<h3>5. Types of gradients</h3>
+<ul>
+<li><strong>Positive:</strong> Line rises from left to right.</li>
+<li><strong>Negative:</strong> Line falls from left to right.</li>
+<li><strong>Zero:</strong> Horizontal line.</li>
+<li><strong>Undefined:</strong> Vertical line.</li>
+</ul>
+
+<h3>6. Practical example: Gym membership</h3>
+<div class="real">
+A gym charges ₹500 as a registration fee and ₹300 per month.
+
+Let x = number of months.
+
+<div class="formula">C(x) = 300x + 500</div>
+For 6 months:
+<div class="formula">C(6) = 300(6) + 500 = ₹2,300</div>
+
+<strong>Interpretation:</strong>
+<ul>
+<li>Gradient = ₹300 per month.</li>
+<li>Y-intercept = ₹500 registration fee.</li>
+</ul>
+</div>
+
+<h3>7. Compare two mobile plans</h3>
+<p>Suppose two mobile providers offer these plans:</p>
+<table>
+<tr><th>Provider</th><th>Monthly fixed fee</th><th>Cost per GB</th></tr>
+<tr><td>Plan A</td><td>₹100</td><td>₹10</td></tr>
+<tr><td>Plan B</td><td>₹200</td><td>₹5</td></tr>
+</table>
+Their equations are:
+<div class="formula">
+Plan A: C(x) = 100 + 10x<br>
+Plan B: C(x) = 200 + 5x
+</div>
+At 20 GB:
+<div class="formula">
+Plan A = 100 + 10(20) = ₹300<br>
+Plan B = 200 + 5(20) = ₹300
+</div>
+<p>
+Both plans cost the same at 20 GB. Below and above this usage,
+one plan may be more economical than the other.
+</p>
+</section>
+
+<section id="practice">
+<h2>Practice Worksheet</h2>
+<p>
+Attempt these questions independently before opening the solutions.
+Show your working wherever calculations are required.
+</p>
+
+<h3>Part A: Algebra</h3>
+
+<div class="question">
+<strong>1.</strong> Simplify: 5x + 3x - 4 + 9.
+<details><summary>Show answer</summary>8x + 5</details>
+</div>
+
+<div class="question">
+<strong>2.</strong> Simplify: 8a + 4b - 3a + 6b.
+<details><summary>Show answer</summary>5a + 10b</details>
+</div>
+
+<div class="question">
+<strong>3.</strong> Evaluate 2x² + 3x - 4 when x = 3.
+<details><summary>Show answer</summary>23</details>
+</div>
+
+<div class="question">
+<strong>4.</strong> Expand: 4(2x + 5).
+<details><summary>Show answer</summary>8x + 20</details>
+</div>
+
+<div class="question">
+<strong>5.</strong> Expand: (x + 4)(x + 2).
+<details><summary>Show answer</summary>x² + 6x + 8</details>
+</div>
+
+<div class="question">
+<strong>6.</strong> Factorise: x² + 9x + 20.
+<details><summary>Show answer</summary>(x + 4)(x + 5)</details>
+</div>
+
+<h3>Part B: Equations</h3>
+
+<div class="question">
+<strong>7.</strong> Solve: 4x + 7 = 23.
+<details><summary>Show answer</summary>x = 4</details>
+</div>
+
+<div class="question">
+<strong>8.</strong> Solve: 5x - 3 = 2x + 12.
+<details><summary>Show answer</summary>x = 5</details>
+</div>
+
+<div class="question">
+<strong>9.</strong> Solve: 3(x + 4) = 24.
+<details><summary>Show answer</summary>x = 4</details>
+</div>
+
+<div class="question">
+<strong>10.</strong> Solve: 2x + 5 &gt; 13.
+<details><summary>Show answer</summary>x &gt; 4</details>
+</div>
+
+<h3>Part C: Functions</h3>
+
+<div class="question">
+<strong>11.</strong> Given f(x) = 3x + 2, find f(2).
+<details><summary>Show answer</summary>f(2) = 8</details>
+</div>
+
+<div class="question">
+<strong>12.</strong> Given f(x) = x² - 4, find f(3).
+<details><summary>Show answer</summary>f(3) = 5</details>
+</div>
+
+<div class="question">
+<strong>13.</strong> If f(x) = 3x + 2 and f(x) = 20, find x.
+<details><summary>Show answer</summary>3x + 2 = 20; x = 6</details>
+</div>
+
+<div class="question">
+<strong>14.</strong> Given f(x) = 2x + 3, complete the output values for x = -2, -1, 0, 1, 2.
+<details><summary>Show answer</summary>-1, 1, 3, 5, 7</details>
+</div>
+
+<h3>Part D: Practical application</h3>
+
+<div class="question">
+<strong>15. Taxi fare</strong>
+A taxi charges ₹60 as a fixed booking fee and ₹15 per kilometre.
+Write the function and calculate the cost for 12 km.
+<details><summary>Show answer</summary>
+C(x) = 60 + 15x<br>
+C(12) = 60 + 180 = ₹240
+</details>
+</div>
+
+<div class="question">
+<strong>16. Mobile data</strong>
+A provider charges ₹200 fixed and ₹5 for every additional GB.
+Find the total bill for 15 GB.
+<details><summary>Show answer</summary>
+C(x) = 200 + 5x<br>
+C(15) = ₹275
+</details>
+</div>
+
+<div class="question">
+<strong>17. Savings</strong>
+A student starts with ₹500 and saves ₹300 every month.
+Write a function and calculate the savings after 8 months.
+<details><summary>Show answer</summary>
+S(x) = 500 + 300x<br>
+S(8) = ₹2,900
+</details>
+</div>
+
+<div class="question">
+<strong>18. Mathematical reasoning</strong>
+Two straight lines have the same gradient but different y-intercepts.
+Will they have the same graph? Explain.
+<details><summary>Show answer</summary>
+No. They are parallel lines because their gradients are equal
+but their y-intercepts are different.
+</details>
+</div>
+</section>
+
+<section id="revision">
+<h2>Quick Revision: Important Formulas</h2>
+
+<h3>Algebra</h3>
+<div class="formula">a(b + c) = ab + ac</div>
+<div class="formula">(a + b)² = a² + 2ab + b²</div>
+<div class="formula">(a - b)² = a² - 2ab + b²</div>
+<div class="formula">a² - b² = (a - b)(a + b)</div>
+
+<h3>Functions</h3>
+<div class="formula">f(x) = Output based on input x</div>
+<div class="formula">y = mx + c</div>
+
+<h3>Gradient</h3>
+<div class="formula">
+m = (y₂ - y₁) / (x₂ - x₁)
+</div>
+
+<h3>Key concepts to remember</h3>
+<ul>
+<li>Variables represent numbers.</li>
+<li>Only like terms can be combined.</li>
+<li>Expansion removes brackets through multiplication.</li>
+<li>Factorisation is the reverse of expansion.</li>
+<li>Whatever operation is performed on one side of an equation
+must also be performed on the other.</li>
+<li>Every input in a function must have exactly one output.</li>
+<li>Domain means permitted inputs; range means corresponding outputs.</li>
+<li>Gradient measures the rate of change.</li>
+<li>The y-intercept is where the graph crosses the y-axis.</li>
+</ul>
+
+<div class="real">
+<strong>Final challenge:</strong>
+A company charges ₹250 as a fixed service fee and ₹40 per hour.
+
+1. Write an equation for the total cost.
+2. Calculate the cost for 5 hours.
+3. If the total bill is ₹650, how many hours of service were used?
+4. Identify the gradient and y-intercept.
+5. Explain what each represents in the real-world situation.
+</div>
+
+<details>
+<summary>Show challenge solution</summary>
+1. C(x) = 250 + 40x<br>
+2. C(5) = 250 + 200 = ₹450<br>
+3. 650 = 250 + 40x; x = 10 hours<br>
+4. Gradient = 40; y-intercept = 250<br>
+5. ₹40 is the hourly charge and ₹250 is the fixed service fee.
+</details>
+</section>
+
+</main>
+
+<footer>
+<p><strong>Grade 9 IB Mathematics</strong></p>
+<p>Algebra & Basics of Functions | Learning Notes & Practice</p>
+<p>Learn the concept. Understand the application. Solve the problem.</p>
+</footer>
+
+<script>
+function calculateFunction() {
+    const x = Number(document.getElementById("functionInput").value);
+    const result = document.getElementById("functionResult");
+
+    if (document.getElementById("functionInput").value.trim() === "") {
+        result.textContent = "Please enter a number.";
+        return;
+    }
+
+    result.textContent = "f(" + x + ") = 3(" + x + ") + 5 = " + (3*x+5);
+}
+
+// Draw a coordinate graph for y = 2x + 1.
+function drawGraph() {
+    const canvas = document.getElementById("graph");
+    const ctx = canvas.getContext("2d");
+
+    const w = canvas.width;
+    const h = canvas.height;
+    const ox = w / 2;
+    const oy = h / 2;
+    const scale = 48;
+
+    ctx.clearRect(0, 0, w, h);
+
+    // Grid
+    ctx.strokeStyle = "#e5eaf1";
+    ctx.lineWidth = 1;
+
+    for (let x = 0; x <= w; x += scale) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, h);
+        ctx.stroke();
+    }
+
+    for (let y = 0; y <= h; y += scale) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+    }
+
+    // Axes
+    ctx.strokeStyle = "#263449";
+    ctx.lineWidth = 2;
+
+    ctx.beginPath();
+    ctx.moveTo(0, oy);
+    ctx.lineTo(w, oy);
+    ctx.moveTo(ox, 0);
+    ctx.lineTo(ox, h);
+    ctx.stroke();
+
+    ctx.fillStyle = "#263449";
+    ctx.font = "13px Arial";
+    ctx.fillText("x", w - 17, oy - 10);
+    ctx.fillText("y", ox + 10, 17);
+
+    // Tick labels
+    for (let i = -7; i <= 7; i++) {
+        if (i !== 0) {
+            ctx.fillText(String(i), ox + i * scale - 4, oy + 17);
+        }
+    }
+
+    for (let i = -3; i <= 3; i++) {
+        if (i !== 0) {
+            ctx.fillText(String(i), ox + 9, oy - i * scale + 4);
+        }
+    }
+
+    // Line y = 2x + 1
+    ctx.strokeStyle = "#1756a9";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+
+    for (let px = 0; px <= w; px++) {
+        const x = (px - ox) / scale;
+        const y = 2*x + 1;
+        const py = oy - y*scale;
+
+        if (px === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+    }
+
+    ctx.stroke();
+
+    // Mark points
+    ctx.fillStyle = "#16835d";
+    for (let x = -4; x <= 4; x++) {
+        const y = 2*x + 1;
+        const px = ox + x*scale;
+        const py = oy - y*scale;
+
+        if (py >= 0 && py <= h) {
+            ctx.beginPath();
+            ctx.arc(px, py, 5, 0, Math.PI*2);
+            ctx.fill();
+        }
+    }
+
+    ctx.fillStyle = "#1756a9";
+    ctx.font = "bold 14px Arial";
+    ctx.fillText("y = 2x + 1", 15, 25);
+}
+
+drawGraph();
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IB Physics | Class 11 | Mechanics — Session 01</title>
+<style>
+:root{
+ --primary:#1756a9;--primary-dark:#103d79;--light:#eef5ff;
+ --text:#263449;--muted:#64748b;--border:#dce5ef;--bg:#f5f7fb;
+ --green:#16835d;--orange:#d97706;--red:#b54747;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.72}
+header{background:linear-gradient(120deg,#103d79,#2468bb);color:white;padding:52px 22px}
+.hero,main,footer{max-width:1050px;margin:auto}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.88}
+h1{font-size:clamp(30px,5vw,45px);line-height:1.2;margin:12px 0}
+header p{max-width:720px;color:#e4edff}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.meta span{background:#ffffff1c;border:1px solid #ffffff40;padding:7px 13px;border-radius:20px;font-size:13px}
+nav{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--border);overflow-x:auto;white-space:nowrap;padding:12px max(18px,calc((100% - 1050px)/2))}
+nav a{display:inline-block;color:var(--primary-dark);text-decoration:none;font-size:13px;font-weight:bold;padding:7px 12px}
+nav a:hover{background:var(--light);border-radius:5px}
+main{padding:28px 18px 65px}
+section{background:white;border:1px solid var(--border);border-radius:12px;padding:26px;margin:23px 0;scroll-margin-top:75px}
+h2{color:var(--primary-dark);font-size:25px;margin-top:0}
+h3{color:var(--primary);font-size:18px;margin-top:27px}
+h4{margin-bottom:7px}
+p{margin:10px 0}
+ul,ol{padding-left:23px}li{margin:6px 0}
+.formula{background:#f0f5fc;border-left:4px solid var(--primary);border-radius:5px;padding:14px 18px;margin:15px 0;font-family:Georgia,serif;font-size:19px;overflow-x:auto}
+.example{border:1px solid var(--border);border-radius:9px;padding:17px;margin:15px 0}
+.example-title{color:var(--green);font-weight:bold;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.answer{color:var(--green);font-weight:bold}
+.tip,.warning,.real{padding:15px;border-radius:7px;margin:15px 0}
+.tip{background:#edf6ff;border-left:4px solid #3686cf}
+.warning{background:#fff6e8;border-left:4px solid var(--orange)}
+.real{background:#eaf7f0;border-left:4px solid var(--green)}
+table{border-collapse:collapse;width:100%;margin:15px 0;font-size:14px}
+th,td{padding:11px;border:1px solid var(--border);text-align:left}
+th{background:#eff4fb;color:var(--primary-dark)}
+.calculator{background:#f7f9fd;border:1px solid var(--border);padding:19px;border-radius:9px;margin:20px 0}
+input,select{padding:10px;width:100%;max-width:220px;border:1px solid #bdcadb;border-radius:6px;font-size:15px;margin:5px 0 12px}
+button{background:var(--primary);color:white;padding:10px 17px;border:0;border-radius:6px;cursor:pointer;font-size:14px}
+button:hover{background:var(--primary-dark)}
+.result{font-weight:bold;color:var(--green);margin-top:12px}
+details{border:1px solid var(--border);border-radius:7px;margin:12px 0;padding:12px 15px}
+summary{cursor:pointer;color:var(--primary-dark);font-weight:bold}
+.question{padding:12px 0;border-bottom:1px solid #edf0f4}
+.diagram{display:block;width:100%;max-width:680px;margin:18px auto;border:1px solid var(--border);border-radius:8px;background:#fff}
+.small{font-size:13px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:30px 15px;font-size:13px}
+@media(max-width:600px){section{padding:18px}header{padding:38px 20px}table{font-size:12px}th,td{padding:8px}}
+@media print{nav,button,.calculator{display:none!important}body{background:white}section{break-inside:avoid;border:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">Physics | Class 11 | IB Diploma Programme</div>
+  <h1>Mechanics:<br>Describing and Explaining Motion</h1>
+  <p>Explore how objects move, how motion is represented mathematically, and how forces change an object's motion. Connect equations and diagrams to situations such as cycling, braking, lifting and travelling.</p>
+  <div class="meta">
+   <span>Class 11</span><span>IB Physics</span><span>Session 01</span><span>Approx. 75–90 minutes</span><span>Concepts + Practice</span>
+  </div>
+ </div>
+</header>
+<nav>
+ <a href="#overview">Overview</a><a href="#quantities">Quantities</a><a href="#kinematics">Kinematics</a><a href="#graphs">Graphs</a><a href="#forces">Forces</a><a href="#newton">Newton's Laws</a><a href="#applications">Applications</a><a href="#practice">Practice</a><a href="#revision">Revision</a>
+</nav>
+<main>
+<section id="overview">
+ <h2>Welcome to Mechanics!</h2>
+ <p>Mechanics is the branch of physics that studies motion and the forces associated with it. It helps us explain why a ball changes direction, why a bicycle slows down, and why a passenger moves forward when a vehicle brakes.</p>
+ <div class="real"><strong>Think about this:</strong> A cyclist is moving along a straight road. The cyclist pedals harder and speeds up. Later, the cyclist stops pedalling and gradually slows down. What changed the cyclist's motion? How could we describe the speed-up mathematically?</div>
+ <h3>Learning objectives</h3>
+ <ul>
+  <li>Distinguish scalar quantities from vector quantities.</li>
+  <li>Use displacement, velocity and acceleration with correct SI units.</li>
+  <li>Apply constant-acceleration equations to solve motion problems.</li>
+  <li>Interpret displacement–time and velocity–time graphs.</li>
+  <li>Identify forces using free-body diagrams.</li>
+  <li>Apply Newton's three laws and the relationship between resultant force and acceleration.</li>
+  <li>Explain everyday motion using physics and evaluate whether an answer is reasonable.</li>
+ </ul>
+ <h3>Suggested session flow</h3>
+ <table><tr><th>Stage</th><th>Focus</th><th>Suggested time</th></tr>
+ <tr><td>1</td><td>Scalars, vectors and motion quantities</td><td>15 min</td></tr>
+ <tr><td>2</td><td>Constant acceleration and motion graphs</td><td>20 min</td></tr>
+ <tr><td>3</td><td>Forces and Newton's laws</td><td>25 min</td></tr>
+ <tr><td>4</td><td>Worked examples and discussion</td><td>10 min</td></tr>
+ <tr><td>5</td><td>Independent practice and review</td><td>15–20 min</td></tr></table>
+</section>
+
+<section id="quantities">
+ <h2>1. Describing Physical Quantities</h2>
+ <h3>1.1 Scalars and vectors</h3>
+ <p>A <strong>scalar</strong> has magnitude only. A <strong>vector</strong> has both magnitude and direction. Direction matters whenever we describe displacement, velocity, acceleration or force.</p>
+ <table><tr><th>Scalar quantity</th><th>Vector quantity</th></tr>
+ <tr><td>Distance</td><td>Displacement</td></tr><tr><td>Speed</td><td>Velocity</td></tr><tr><td>Mass</td><td>Force</td></tr><tr><td>Time</td><td>Acceleration</td></tr><tr><td>Energy</td><td>Momentum</td></tr></table>
+ <div class="example"><div class="example-title">Example: Walking to a shop</div>
+ A student walks 30 m east, then 10 m west. The total <strong>distance</strong> is 40 m. The final <strong>displacement</strong> is 20 m east.
+ <div class="formula">Distance = 30 + 10 = 40 m<br>Displacement = 30 − 10 = 20 m east</div>
+ </div>
+ <div class="warning"><strong>Common mistake:</strong> Distance and displacement are not interchangeable. Distance is the total path travelled; displacement is the change in position from start to finish.</div>
+ <h3>1.2 SI units used in mechanics</h3>
+ <table><tr><th>Quantity</th><th>Symbol</th><th>SI unit</th><th>Unit symbol</th></tr>
+ <tr><td>Displacement</td><td>s or Δx</td><td>metre</td><td>m</td></tr><tr><td>Time</td><td>t</td><td>second</td><td>s</td></tr><tr><td>Velocity</td><td>v</td><td>metre per second</td><td>m s⁻¹</td></tr><tr><td>Acceleration</td><td>a</td><td>metre per second squared</td><td>m s⁻²</td></tr><tr><td>Mass</td><td>m</td><td>kilogram</td><td>kg</td></tr><tr><td>Force</td><td>F</td><td>newton</td><td>N</td></tr></table>
+ <h3>1.3 Distance, displacement, speed and velocity</h3>
+ <div class="formula">Average speed = total distance ÷ total time</div>
+ <div class="formula">Average velocity = displacement ÷ time taken</div>
+ <p>Average speed is a scalar. Average velocity is a vector and therefore includes direction.</p>
+ <div class="example"><div class="example-title">Worked example</div>
+ A runner completes one 400 m lap in 80 s and finishes at the starting point.
+ <p>Average speed = 400 ÷ 80 = <strong>5.0 m s⁻¹</strong>.</p>
+ <p>Displacement = 0 m, so average velocity = 0 ÷ 80 = <strong>0 m s⁻¹</strong>.</p>
+ </div>
+</section>
+
+<section id="kinematics">
+ <h2>2. Kinematics: Motion in a Straight Line</h2>
+ <p>Kinematics describes motion without considering the forces that cause it. For this session, we will focus on motion in one dimension and constant acceleration.</p>
+ <h3>2.1 Velocity and acceleration</h3>
+ <div class="formula">Average acceleration, a = (v − u) ÷ t</div>
+ <p>Here, <strong>u</strong> is initial velocity, <strong>v</strong> is final velocity and <strong>t</strong> is the time interval. Acceleration is the rate of change of velocity. A change in speed, direction, or both means the velocity changes.</p>
+ <div class="example"><div class="example-title">Worked example: A car accelerates</div>
+ A car's velocity increases from 4 m s⁻¹ to 16 m s⁻¹ in 6 s.
+ <div class="formula">a = (v − u) / t<br>a = (16 − 4) / 6<br>a = 2.0 m s⁻²</div>
+ <div class="answer">The car's average acceleration is 2.0 m s⁻² in the direction of its motion.</div>
+ </div>
+ <h3>2.2 Equations of uniformly accelerated motion</h3>
+ <p>When acceleration is constant, the following equations can be used. Check that the quantities refer to the same time interval and use consistent SI units.</p>
+ <div class="formula">v = u + at</div>
+ <div class="formula">s = ut + ½at²</div>
+ <div class="formula">v² = u² + 2as</div>
+ <div class="formula">s = ½(u + v)t</div>
+ <table><tr><th>Symbol</th><th>Meaning</th><th>SI unit</th></tr><tr><td>u</td><td>Initial velocity</td><td>m s⁻¹</td></tr><tr><td>v</td><td>Final velocity</td><td>m s⁻¹</td></tr><tr><td>a</td><td>Constant acceleration</td><td>m s⁻²</td></tr><tr><td>t</td><td>Time interval</td><td>s</td></tr><tr><td>s</td><td>Displacement</td><td>m</td></tr></table>
+ <div class="tip"><strong>Problem-solving method:</strong> Write down the known values, identify the unknown, choose an equation containing those quantities, substitute with units, and check whether the result is sensible.</div>
+ <div class="example"><div class="example-title">Worked example: Braking</div>
+ A bicycle moving at 12 m s⁻¹ slows uniformly to rest in 4 s. Find its acceleration and displacement while braking.
+ <p>Known: u = 12 m s⁻¹, v = 0, t = 4 s.</p>
+ <div class="formula">a = (v − u) / t = (0 − 12) / 4 = −3.0 m s⁻²</div>
+ <div class="formula">s = ½(u + v)t = ½(12 + 0)(4) = 24 m</div>
+ <div class="answer">Acceleration = −3.0 m s⁻²; braking displacement = 24 m.</div>
+ <p class="small">The negative sign indicates acceleration opposite to the chosen positive direction.</p>
+ </div>
+ <h3>2.3 Interactive constant-acceleration calculator</h3>
+ <div class="calculator">
+  <strong>Calculate final velocity and displacement</strong>
+  <p>Enter initial velocity, acceleration and time. The calculator assumes constant acceleration.</p>
+  <label>Initial velocity u (m s⁻¹)<br><input id="u" type="number" step="any" value="3"></label><br>
+  <label>Acceleration a (m s⁻²)<br><input id="a" type="number" step="any" value="2"></label><br>
+  <label>Time t (s)<br><input id="t" type="number" step="any" value="5"></label><br>
+  <button onclick="calculateMotion()">Calculate</button>
+  <div class="result" id="motionResult" aria-live="polite">Your results will appear here.</div>
+ </div>
+</section>
+
+<section id="graphs">
+ <h2>3. Representing Motion with Graphs</h2>
+ <h3>3.1 Displacement–time graphs</h3>
+ <p>The gradient of a displacement–time graph represents velocity.</p>
+ <ul><li>A horizontal line means the object is stationary.</li><li>A straight sloping line means constant velocity.</li><li>A changing gradient means velocity is changing.</li></ul>
+ <h3>3.2 Velocity–time graphs</h3>
+ <p>The gradient of a velocity–time graph represents acceleration. The signed area between the graph and the time axis represents displacement.</p>
+ <ul><li>A horizontal line means constant velocity.</li><li>A straight sloping line means constant acceleration.</li><li>A line below the time axis represents velocity in the negative direction.</li></ul>
+ <svg class="diagram" viewBox="0 0 680 280" role="img" aria-label="Velocity time graph showing velocity increasing linearly with time">
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#263449" stroke-width="1.2"/></marker></defs>
+  <path d="M65 225 L630 225 M65 225 L65 25" stroke="#263449" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M65 225 L565 55" stroke="#1756a9" stroke-width="4" fill="none"/>
+  <path d="M65 225 L565 225 L565 55 Z" fill="#d9eaff" opacity=".7"/>
+  <text x="625" y="247" font-size="14" fill="#263449">time (s)</text><text x="18" y="30" font-size="14" fill="#263449">v</text>
+  <text x="75" y="245" font-size="12" fill="#64748b">0</text><text x="570" y="245" font-size="12" fill="#64748b">t</text>
+  <text x="80" y="45" font-size="13" fill="#1756a9">Increasing velocity</text><text x="310" y="195" font-size="13" fill="#103d79">Area = displacement</text>
+ </svg>
+ <div class="example"><div class="example-title">Reading a velocity–time graph</div>
+ An object accelerates uniformly from 0 to 10 m s⁻¹ over 5 s. Its displacement is the triangular area under the graph.
+ <div class="formula">Displacement = ½ × base × height<br>= ½ × 5 × 10 = 25 m</div>
+ </div>
+ <div class="warning"><strong>Graph interpretation:</strong> Do not confuse the gradient and the area. On a velocity–time graph, gradient gives acceleration; area gives displacement.</div>
+</section>
+
+<section id="forces">
+ <h2>4. Forces and Free-Body Diagrams</h2>
+ <p>A force is an interaction that can change an object's velocity or deform it. Force is a vector and is measured in newtons (N).</p>
+ <h3>4.1 Common forces</h3>
+ <table><tr><th>Force</th><th>Description</th><th>Typical symbol</th></tr>
+ <tr><td>Weight</td><td>Gravitational force acting on a mass</td><td>W or mg</td></tr>
+ <tr><td>Normal contact force</td><td>Contact force perpendicular to a surface</td><td>N or R</td></tr>
+ <tr><td>Friction</td><td>Contact force opposing relative motion or its tendency</td><td>F<sub>f</sub></td></tr>
+ <tr><td>Tension</td><td>Pull transmitted through a taut string or cable</td><td>T</td></tr>
+ <tr><td>Drag / air resistance</td><td>Resistive force from a fluid</td><td>F<sub>D</sub></td></tr>
+ <tr><td>Applied force</td><td>Push or pull from an external agent</td><td>F</td></tr></table>
+ <h3>4.2 Weight and mass</h3>
+ <div class="formula">Weight, W = mg</div>
+ <p>Mass is a measure of inertia and is measured in kilograms. Weight is a gravitational force and is measured in newtons. Near Earth's surface, use g ≈ 9.81 m s⁻² unless a question specifies another value.</p>
+ <div class="example"><div class="example-title">Worked example: Weight</div>
+ A student has a mass of 60 kg. Find the student's weight near Earth's surface.
+ <div class="formula">W = mg = 60 × 9.81 = 588.6 N</div>
+ <div class="answer">Weight ≈ 589 N, acting vertically downwards.</div>
+ </div>
+ <h3>4.3 Free-body diagrams</h3>
+ <p>A free-body diagram (FBD) shows the forces acting <strong>on one chosen object</strong>. Represent the object simply and draw each external force as an arrow from it. Label the force and its direction.</p>
+ <svg class="diagram" viewBox="0 0 680 270" role="img" aria-label="Free body diagram of a block on a horizontal surface with normal force, weight, applied force and friction">
+  <rect x="260" y="112" width="130" height="75" rx="5" fill="#e9f1fb" stroke="#1756a9" stroke-width="2"/>
+  <path d="M235 190 H415" stroke="#263449" stroke-width="3"/>
+  <path d="M325 112 V38" stroke="#16835d" stroke-width="3"/><path d="M318 48 L325 35 L332 48" fill="none" stroke="#16835d" stroke-width="3"/>
+  <path d="M325 187 V250" stroke="#d97706" stroke-width="3"/><path d="M318 239 L325 252 L332 239" fill="none" stroke="#d97706" stroke-width="3"/>
+  <path d="M390 148 H505" stroke="#1756a9" stroke-width="3"/><path d="M493 141 L507 148 L493 155" fill="none" stroke="#1756a9" stroke-width="3"/>
+  <path d="M260 148 H150" stroke="#b54747" stroke-width="3"/><path d="M162 141 L148 148 L162 155" fill="none" stroke="#b54747" stroke-width="3"/>
+  <text x="340" y="35" fill="#16835d" font-size="15">Normal force, N</text><text x="340" y="250" fill="#d97706" font-size="15">Weight, mg</text>
+  <text x="510" y="153" fill="#1756a9" font-size="15">Applied force</text><text x="75" y="137" fill="#b54747" font-size="15">Friction</text>
+  <text x="305" y="156" fill="#263449" font-size="16">Block</text>
+ </svg>
+ <div class="tip"><strong>FBD checklist:</strong> Choose the object; include only forces acting on it; show directions; label forces; do not draw velocity or acceleration as forces.</div>
+ <h3>4.4 Resultant force</h3>
+ <p>The resultant (net) force is the vector sum of all forces acting on an object. If forces act along one straight line, choose a positive direction and add forces with signs.</p>
+ <div class="formula">ΣF = F<sub>resultant</sub></div>
+ <p>If the resultant force is zero, the object is in equilibrium: it remains at rest or continues with constant velocity.</p>
+</section>
+
+<section id="newton">
+ <h2>5. Newton's Laws of Motion</h2>
+ <h3>5.1 Newton's First Law — inertia</h3>
+ <p>An object remains at rest or continues moving with constant velocity in a straight line unless acted on by a non-zero resultant external force.</p>
+ <div class="real"><strong>Everyday connection:</strong> When a bus brakes suddenly, passengers tend to continue moving forward. Their bodies tend to maintain their previous state of motion. This tendency is called <strong>inertia</strong>.</div>
+ <h3>5.2 Newton's Second Law</h3>
+ <p>The resultant force on an object is equal to the rate of change of its momentum. For constant mass, this becomes:</p>
+ <div class="formula">ΣF = ma</div>
+ <p>Resultant force and acceleration point in the same direction. A larger resultant force produces a larger acceleration for the same mass; a larger mass produces a smaller acceleration for the same resultant force.</p>
+ <div class="example"><div class="example-title">Worked example: Pushing a trolley</div>
+ A 20 kg trolley experiences a resultant forward force of 50 N. Find its acceleration.
+ <div class="formula">ΣF = ma<br>a = ΣF / m = 50 / 20<br>a = 2.5 m s⁻²</div>
+ <div class="answer">The trolley accelerates at 2.5 m s⁻² forwards.</div>
+ </div>
+ <h3>5.3 Newton's Third Law</h3>
+ <p>When object A exerts a force on object B, object B simultaneously exerts an equal-magnitude force in the opposite direction on object A.</p>
+ <div class="real"><strong>Example: Walking</strong> Your foot pushes the ground backwards. The ground exerts a forward force on your foot. This forward force helps you move.</div>
+ <div class="warning"><strong>Important:</strong> Action–reaction forces act on two different objects. They do not cancel each other on a single object's free-body diagram.</div>
+ <h3>5.4 Friction</h3>
+ <p>Friction acts parallel to the contact surface and opposes relative sliding or the tendency to slide. A simplified model for kinetic friction is:</p>
+ <div class="formula">F<sub>friction</sub> = μN</div>
+ <p>Here μ is the coefficient of friction (dimensionless) and N is the normal contact force. This model applies to kinetic friction in the situations specified by the question; static friction adjusts up to a limiting value.</p>
+ <div class="example"><div class="example-title">Worked example: A box on a level floor</div>
+ A 10 kg box slides on a horizontal floor. The coefficient of kinetic friction is 0.20. Take g = 9.81 m s⁻². Find the friction force.
+ <div class="formula">N = mg = 10 × 9.81 = 98.1 N<br>F<sub>f</sub> = μN = 0.20 × 98.1 = 19.62 N</div>
+ <div class="answer">Friction ≈ 19.6 N, opposite the direction of sliding.</div>
+ </div>
+</section>
+
+<section id="applications">
+ <h2>6. Putting the Ideas Together</h2>
+ <h3>Case study: A delivery scooter accelerates</h3>
+ <p>A scooter and rider have a combined mass of 150 kg. The forward driving force is 600 N and the total resistive force is 150 N.</p>
+ <ol>
+  <li>Calculate the resultant force.</li><li>Calculate the acceleration.</li><li>If it starts from rest and acceleration remains constant for 4 s, find its final velocity.</li><li>Calculate its displacement during these 4 s.</li>
+ </ol>
+ <details><summary>Show the worked solution</summary>
+  <p><strong>1. Resultant force:</strong> ΣF = 600 − 150 = 450 N forwards.</p>
+  <p><strong>2. Acceleration:</strong> a = ΣF/m = 450/150 = 3.0 m s⁻².</p>
+  <p><strong>3. Final velocity:</strong> v = u + at = 0 + 3.0(4) = 12 m s⁻¹.</p>
+  <p><strong>4. Displacement:</strong> s = ut + ½at² = 0 + ½(3.0)(4²) = 24 m.</p>
+  <div class="answer">Results: 450 N forwards; 3.0 m s⁻²; 12 m s⁻¹; 24 m.</div>
+ </details>
+ <h3>Interactive force calculator</h3>
+ <div class="calculator">
+  <strong>Apply Newton's Second Law</strong>
+  <p>Enter mass and the resultant force. Use a negative force if it acts opposite to your chosen positive direction.</p>
+  <label>Mass (kg)<br><input id="mass" type="number" min="0.0001" step="any" value="12"></label><br>
+  <label>Resultant force (N)<br><input id="force" type="number" step="any" value="36"></label><br>
+  <button onclick="calculateForce()">Calculate acceleration</button>
+  <div class="result" id="forceResult" aria-live="polite">Your result will appear here.</div>
+ </div>
+</section>
+
+<section id="practice">
+ <h2>Practice Worksheet</h2>
+ <p>Attempt each question independently. Show your working, include units and state directions where required. Open the solution only after attempting the question.</p>
+ <h3>Part A: Concepts and quantities</h3>
+ <div class="question"><strong>1.</strong> State whether each quantity is scalar or vector: (a) distance, (b) displacement, (c) acceleration, (d) mass, (e) force.
+ <details><summary>Show answer</summary>Distance — scalar; displacement — vector; acceleration — vector; mass — scalar; force — vector.</details></div>
+ <div class="question"><strong>2.</strong> A person walks 8 m east and then 3 m west. Find (a) total distance and (b) displacement.
+ <details><summary>Show answer</summary>Distance = 8 + 3 = 11 m. Displacement = 8 − 3 = 5 m east.</details></div>
+ <div class="question"><strong>3.</strong> Explain the difference between mass and weight.
+ <details><summary>Show answer</summary>Mass measures inertia and is measured in kg. Weight is the gravitational force on a mass, W = mg, and is measured in N. Weight depends on the local gravitational field strength.</details></div>
+ <h3>Part B: Kinematics</h3>
+ <div class="question"><strong>4.</strong> A car's velocity changes from 5 m s⁻¹ to 17 m s⁻¹ in 4 s. Calculate its average acceleration.
+ <details><summary>Show answer</summary>a = (17 − 5)/4 = 3.0 m s⁻².</details></div>
+ <div class="question"><strong>5.</strong> A train starts from rest and accelerates uniformly at 0.80 m s⁻² for 10 s. Find its final velocity and displacement.
+ <details><summary>Show answer</summary>v = u + at = 0 + 0.80(10) = 8.0 m s⁻¹. s = ut + ½at² = 0 + ½(0.80)(100) = 40 m.</details></div>
+ <div class="question"><strong>6.</strong> A ball moving at 20 m s⁻¹ is brought to rest uniformly over 5 s. Find its acceleration and displacement.
+ <details><summary>Show answer</summary>a = (0 − 20)/5 = −4.0 m s⁻². s = ½(20 + 0)(5) = 50 m.</details></div>
+ <div class="question"><strong>7.</strong> A velocity–time graph is a straight line from 2 m s⁻¹ at t = 0 s to 8 m s⁻¹ at t = 3 s. Find (a) acceleration and (b) displacement in the 3 s.
+ <details><summary>Show answer</summary>a = (8 − 2)/3 = 2.0 m s⁻². Displacement = trapezium area = ½(2 + 8)(3) = 15 m.</details></div>
+ <h3>Part C: Forces</h3>
+ <div class="question"><strong>8.</strong> Calculate the weight of a 45 kg object on Earth. Use g = 9.81 m s⁻².
+ <details><summary>Show answer</summary>W = mg = 45 × 9.81 = 441.45 N ≈ 441 N downwards.</details></div>
+ <div class="question"><strong>9.</strong> A resultant force of 24 N acts on a 6 kg object. Calculate its acceleration.
+ <details><summary>Show answer</summary>a = F/m = 24/6 = 4.0 m s⁻² in the direction of the resultant force.</details></div>
+ <div class="question"><strong>10.</strong> A 5 kg box is pulled right with 30 N while friction acts left with 10 N. Find the resultant force and acceleration.
+ <details><summary>Show answer</summary>Resultant force = 30 − 10 = 20 N right. a = 20/5 = 4.0 m s⁻² right.</details></div>
+ <div class="question"><strong>11.</strong> State Newton's Third Law and explain why the two forces do not cancel on one object's FBD.
+ <details><summary>Show answer</summary>Forces between two interacting objects are equal in magnitude and opposite in direction, acting simultaneously on different objects. They do not cancel on one object's FBD because only one of the pair acts on that chosen object.</details></div>
+ <h3>Part D: Extended thinking</h3>
+ <div class="question"><strong>12.</strong> A passenger standing in a bus leans forward when the bus brakes. Explain this using Newton's First Law.
+ <details><summary>Show answer</summary>The passenger's body tends to continue moving with its original velocity due to inertia. When the bus slows, the passenger's body initially continues forwards relative to the bus.</details></div>
+ <div class="question"><strong>13.</strong> A 2.0 kg object experiences two horizontal forces: 9 N east and 5 N west. Find the acceleration, including direction.
+ <details><summary>Show answer</summary>Resultant force = 9 − 5 = 4 N east. a = 4/2.0 = 2.0 m s⁻² east.</details></div>
+ <div class="question"><strong>14.</strong> A student says, “If an object is moving, there must be a resultant force in the direction of motion.” Explain why this statement is incorrect.
+ <details><summary>Show answer</summary>An object can move with constant velocity when the resultant force is zero. A non-zero resultant force is required to change velocity, not to maintain constant velocity.</details></div>
+</section>
+
+<section id="revision">
+ <h2>Quick Revision: Key Equations and Ideas</h2>
+ <h3>Kinematics</h3>
+ <div class="formula">Average speed = total distance / total time</div>
+ <div class="formula">Average velocity = displacement / time</div>
+ <div class="formula">a = (v − u) / t</div>
+ <div class="formula">v = u + at</div>
+ <div class="formula">s = ut + ½at²</div>
+ <div class="formula">v² = u² + 2as</div>
+ <div class="formula">s = ½(u + v)t</div>
+ <h3>Forces</h3>
+ <div class="formula">Weight: W = mg</div>
+ <div class="formula">Newton's Second Law: ΣF = ma (constant mass)</div>
+ <div class="formula">Kinetic friction model: F<sub>f</sub> = μN</div>
+ <h3>Key ideas to remember</h3>
+ <ul>
+  <li>Vectors have magnitude and direction; scalars have magnitude only.</li>
+  <li>Acceleration is the rate of change of velocity.</li>
+  <li>For constant acceleration, use the SUVAT equations.</li>
+  <li>Gradient of a displacement–time graph is velocity.</li>
+  <li>Gradient of a velocity–time graph is acceleration; area gives displacement.</li>
+  <li>A free-body diagram includes forces acting on one chosen object.</li>
+  <li>Zero resultant force means zero acceleration, not necessarily zero velocity.</li>
+  <li>Newton's Third Law pairs act on different objects.</li>
+ </ul>
+ <div class="real"><strong>Exit challenge</strong><br>
+ A 1,200 kg car travels at 20 m s⁻¹. It brakes uniformly and stops in 5.0 s.
+ <ol><li>Calculate its acceleration.</li><li>Calculate the resultant braking force.</li><li>Calculate the stopping distance.</li><li>Explain why the force is opposite to the car's initial velocity.</li></ol>
+ <details><summary>Show challenge solution</summary>
+  <p>a = (0 − 20)/5.0 = −4.0 m s⁻².</p>
+  <p>ΣF = ma = 1,200(−4.0) = −4,800 N. The braking force has magnitude 4,800 N and acts opposite to the initial motion.</p>
+  <p>s = ½(u + v)t = ½(20 + 0)(5.0) = 50 m.</p>
+  <p>The resultant force acts opposite to the velocity to reduce the car's speed to zero.</p>
+ </details></div>
+ <p class="tip"><strong>Before the next session:</strong> Review your use of signs and units, practise drawing free-body diagrams, and make sure you can explain the difference between velocity and acceleration in words.</p>
+</section>
+</main>
+<footer>
+ <p><strong>IB Physics | Class 11</strong></p>
+ <p>Mechanics: Describing and Explaining Motion | Session 01</p>
+ <p>Understand the concept. Model the situation. Explain the physics.</p>
+</footer>
+<script>
+function calculateMotion(){
+ const us=document.getElementById('u').value,as=document.getElementById('a').value,ts=document.getElementById('t').value;
+ const out=document.getElementById('motionResult');
+ if(us.trim()===''||as.trim()===''||ts.trim()===''){out.textContent='Please enter all three values.';return;}
+ const u=Number(us),a=Number(as),t=Number(ts);
+ if(!Number.isFinite(u)||!Number.isFinite(a)||!Number.isFinite(t)||t<0){out.textContent='Enter valid numbers and a time greater than or equal to zero.';return;}
+ const v=u+a*t,s=u*t+0.5*a*t*t;
+ out.textContent=`Final velocity v = ${v.toFixed(3)} m s⁻¹; displacement s = ${s.toFixed(3)} m.`;
+}
+function calculateForce(){
+ const ms=document.getElementById('mass').value,fs=document.getElementById('force').value,out=document.getElementById('forceResult');
+ if(ms.trim()===''||fs.trim()===''){out.textContent='Please enter both values.';return;}
+ const m=Number(ms),f=Number(fs);
+ if(!Number.isFinite(m)||!Number.isFinite(f)||m<=0){out.textContent='Mass must be a positive number and force must be valid.';return;}
+ const a=f/m;out.textContent=`Acceleration = ${a.toFixed(3)} m s⁻²${a>0?' in the positive direction':a<0?' in the negative direction':'; acceleration is zero'}.`;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IB Physics | Class 11 | Mechanics – Practice Worksheet 01</title>
+
+<style>
+:root {
+    --primary: #0756b5;
+    --primary-dark: #063d82;
+    --light: #eef5ff;
+    --border: #d8e2ef;
+    --text: #202b3c;
+    --muted: #66758a;
+    --success: #16834a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    color: var(--text);
+    line-height: 1.65;
+}
+
+header {
+    background: linear-gradient(120deg, #063d82, #0756b5);
+    color: white;
+    padding: 35px 20px;
+}
+
+.header-content {
+    max-width: 1050px;
+    margin: auto;
+}
+
+header h1 {
+    margin: 8px 0;
+    font-size: 29px;
+}
+
+header p {
+    margin: 5px 0;
+    opacity: .9;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 0 18px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+nav a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+
+section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--primary-dark);
+    margin-top: 0;
+    border-bottom: 2px solid var(--light);
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: var(--primary);
+    margin-top: 24px;
+}
+
+.question {
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 15px 0;
+    background: #fff;
+}
+
+.question p {
+    margin: 5px 0 10px;
+}
+
+.marks {
+    float: right;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+details {
+    margin-top: 12px;
+    background: var(--light);
+    border-radius: 6px;
+    padding: 10px 13px;
+}
+
+summary {
+    color: var(--primary-dark);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.solution {
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+.formula {
+    background: #f0f4f9;
+    border-left: 4px solid var(--primary);
+    padding: 12px;
+    margin: 12px 0;
+    font-family: "Courier New", monospace;
+    overflow-x: auto;
+}
+
+input[type="number"] {
+    width: 75px;
+    padding: 7px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+.score-box {
+    background: var(--light);
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    .question {
+        padding: 12px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    nav, button, .score-box {
+        display: none;
+    }
+
+    section {
+        break-inside: avoid;
+        border: 1px solid #ccc;
+    }
+
+    details {
+        background: white;
+    }
+
+    details:not([open]) .solution {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <p>IB PHYSICS | CLASS 11</p>
+        <h1>Mechanics – Practice Worksheet 01</h1>
+        <p>Motion, Kinematics, Forces and Newton's Laws</p>
+        <p class="muted" style="color:#dceaff">
+            Practice • Apply • Analyse • Evaluate
+        </p>
+    </div>
+</header>
+
+<nav>
+    <a href="#instructions">Instructions</a>
+    <a href="#section-a">Physical Quantities</a>
+    <a href="#section-b">Kinematics</a>
+    <a href="#section-c">Graphs</a>
+    <a href="#section-d">Forces</a>
+    <a href="#section-e">Newton's Laws</a>
+    <a href="#section-f">Challenges</a>
+    <a href="#assessment">Assessment</a>
+</nav>
+
+<div class="container">
+
+<section id="instructions">
+    <h2>Instructions</h2>
+
+    <ul>
+        <li>Attempt all questions before checking the solutions.</li>
+        <li>Show all working for numerical questions.</li>
+        <li>Include appropriate SI units in your answers.</li>
+        <li>Use a calculator where necessary.</li>
+        <li>Assume gravitational acceleration is 9.8 m/s² unless stated otherwise.</li>
+        <li>Open the solution section only after completing each question.</li>
+    </ul>
+
+    <div class="formula">
+        Useful equations:<br><br>
+        v = u + at<br>
+        s = ut + ½at²<br>
+        v² = u² + 2as<br>
+        F = ma<br>
+        Weight = mg<br>
+        Average speed = Total distance / Total time
+    </div>
+
+    <p class="muted">
+        These are original practice questions based on the topics covered in the
+        Mechanics session. They are not official IB examination questions.
+    </p>
+</section>
+
+<section id="section-a">
+    <h2>Section A – Physical Quantities and Motion</h2>
+    <p class="muted">Total: 14 marks</p>
+
+    <div class="question">
+        <span class="marks">2 marks</span>
+        <strong>Q1. Scalars and vectors</strong>
+        <p>
+            Classify each of the following quantities as either a scalar or a vector:
+        </p>
+        <ol type="a">
+            <li>Distance</li>
+            <li>Velocity</li>
+            <li>Mass</li>
+            <li>Acceleration</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <ol type="a">
+                    <li>Distance – Scalar</li>
+                    <li>Velocity – Vector</li>
+                    <li>Mass – Scalar</li>
+                    <li>Acceleration – Vector</li>
+                </ol>
+                Scalars have magnitude only. Vectors have both magnitude and direction.
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q2. Distance and displacement</strong>
+        <p>
+            A student walks 120 m east and then 50 m west.
+        </p>
+        <ol type="a">
+            <li>Calculate the total distance travelled.</li>
+            <li>Calculate the displacement.</li>
+            <li>State the direction of displacement.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <p><strong>(a) Total distance</strong></p>
+                Distance = 120 + 50 = <strong>170 m</strong>
+
+                <p><strong>(b) Displacement</strong></p>
+                Displacement = 120 − 50 = <strong>70 m</strong>
+
+                <p><strong>(c) Direction</strong></p>
+                The student finishes 70 m east of the starting point.
+
+                <strong>Answer: 70 m east.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q3. Average speed and velocity</strong>
+        <p>
+            A cyclist travels 300 m north in 60 seconds and then 100 m south
+            in 20 seconds.
+        </p>
+        <ol type="a">
+            <li>Calculate the total distance.</li>
+            <li>Calculate the magnitude of displacement.</li>
+            <li>Calculate the average speed.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Total distance = 300 + 100 = 400 m
+
+                <p>
+                    Displacement = 300 − 100 = 200 m north
+                </p>
+
+                Total time = 60 + 20 = 80 s
+
+                <div class="formula">
+                    Average speed = Total distance / Total time<br>
+                    = 400 / 80<br>
+                    = 5 m/s
+                </div>
+
+                <strong>Answers:</strong>
+                <ul>
+                    <li>Distance = 400 m</li>
+                    <li>Displacement = 200 m north</li>
+                    <li>Average speed = 5 m/s</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q4. Average velocity</strong>
+        <p>
+            A person walks 80 m east and then returns 30 m west.
+            The total journey takes 25 seconds.
+        </p>
+        Calculate the average velocity, including its direction.
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Net displacement = 80 − 30 = 50 m east.
+
+                <div class="formula">
+                    Average velocity = Displacement / Time<br>
+                    = 50 / 25<br>
+                    = 2 m/s east
+                </div>
+                <strong>Answer: 2 m/s east.</strong>
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="section-b">
+    <h2>Section B – Kinematics and Equations of Motion</h2>
+    <p class="muted">Total: 24 marks</p>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q5. Calculating acceleration</strong>
+        <p>
+            A car increases its velocity from 10 m/s to 25 m/s in 5 seconds.
+        </p>
+        <ol type="a">
+            <li>Identify the initial velocity.</li>
+            <li>Identify the final velocity.</li>
+            <li>Calculate the acceleration.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given:
+                <ul>
+                    <li>Initial velocity, u = 10 m/s</li>
+                    <li>Final velocity, v = 25 m/s</li>
+                    <li>Time, t = 5 s</li>
+                </ul>
+
+                <div class="formula">
+                    a = (v − u) / t<br>
+                    a = (25 − 10) / 5<br>
+                    a = 3 m/s²
+                </div>
+
+                <strong>Answer: 3 m/s².</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q6. Object starting from rest</strong>
+        <p>
+            A motorcycle starts from rest and accelerates uniformly at
+            2.5 m/s² for 8 seconds.
+        </p>
+        <ol type="a">
+            <li>Calculate its final velocity.</li>
+            <li>Calculate the distance travelled.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 0, a = 2.5 m/s², t = 8 s.
+
+                <p><strong>(a) Final velocity</strong></p>
+                <div class="formula">
+                    v = u + at<br>
+                    v = 0 + (2.5 × 8)<br>
+                    v = 20 m/s
+                </div>
+
+                <p><strong>(b) Distance</strong></p>
+                <div class="formula">
+                    s = ut + ½at²<br>
+                    s = 0 + ½ × 2.5 × 8²<br>
+                    s = 80 m
+                </div>
+
+                <strong>Answers: 20 m/s and 80 m.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q7. Braking and deceleration</strong>
+        <p>
+            A car travelling at 30 m/s comes to rest in 6 seconds.
+            Assume uniform deceleration.
+        </p>
+        <ol type="a">
+            <li>Calculate its acceleration.</li>
+            <li>Calculate the braking distance.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 30 m/s, v = 0 m/s, t = 6 s.
+
+                <p><strong>(a) Acceleration</strong></p>
+                <div class="formula">
+                    a = (v − u) / t<br>
+                    a = (0 − 30) / 6<br>
+                    a = −5 m/s²
+                </div>
+
+                <p><strong>(b) Braking distance</strong></p>
+                <div class="formula">
+                    s = ut + ½at²<br>
+                    s = 30 × 6 + ½ × (−5) × 6²<br>
+                    s = 180 − 90<br>
+                    s = 90 m
+                </div>
+
+                <strong>Answers: −5 m/s² and 90 m.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q8. Finding time</strong>
+        <p>
+            A train accelerates from 5 m/s to 20 m/s at a constant rate
+            of 1.5 m/s². Calculate the time taken.
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 5 m/s, v = 20 m/s, a = 1.5 m/s².
+
+                <div class="formula">
+                    v = u + at<br>
+                    t = (v − u) / a<br>
+                    t = (20 − 5) / 1.5<br>
+                    t = 10 s
+                </div>
+
+                <strong>Answer: 10 seconds.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q9. Equation without time</strong>
+        <p>
+            A vehicle accelerates uniformly from 12 m/s to 28 m/s
+            over a distance of 160 m.
+        </p>
+        Calculate its acceleration.
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 12 m/s, v = 28 m/s, s = 160 m.
+
+                <div class="formula">
+                    v² = u² + 2as<br>
+                    28² = 12² + 2 × a × 160<br>
+                    784 = 144 + 320a<br>
+                    640 = 320a<br>
+                    a = 2 m/s²
+                </div>
+
+                <strong>Answer: 2 m/s².</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q10. Understanding negative acceleration</strong>
+        <p>
+            A car is moving east at 18 m/s. Its acceleration is 2 m/s²
+            west for 4 seconds.
+        </p>
+        <ol type="a">
+            <li>Calculate its final velocity.</li>
+            <li>Explain what the negative direction means in this situation.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Taking east as positive:
+                u = +18 m/s and a = −2 m/s².
+
+                <div class="formula">
+                    v = u + at<br>
+                    v = 18 + (−2 × 4)<br>
+                    v = 10 m/s
+                </div>
+
+                The final velocity is 10 m/s east.
+
+                The negative acceleration indicates acceleration towards the west,
+                opposite to the initial direction of motion.
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="section-c">
+    <h2>Section C – Motion Graphs</h2>
+    <p class="muted">Total: 12 marks</p>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q11. Displacement-time graph</strong>
+        <p>
+            An object moves from a displacement of 0 m to 40 m in 8 seconds.
+            Its displacement-time graph is a straight line.
+        </p>
+        <ol type="a">
+            <li>What does the slope of a displacement-time graph represent?</li>
+            <li>Calculate the slope.</li>
+            <li>Describe the motion of the object.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <ol type="a">
+                    <li>The slope represents velocity.</li>
+                    <li>
+                        Slope = Change in displacement / Time
+                        = 40 / 8 = <strong>5 m/s</strong>.
+                    </li>
+                    <li>
+                        A straight line with constant slope indicates constant velocity.
+                    </li>
+                </ol>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q12. Velocity-time graph</strong>
+        <p>
+            A vehicle accelerates uniformly from 0 m/s to 20 m/s
+            over 5 seconds.
+        </p>
+        <ol type="a">
+            <li>What does the slope of a velocity-time graph represent?</li>
+            <li>Calculate the acceleration.</li>
+            <li>Calculate the displacement using the area under the graph.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <ol type="a">
+                    <li>The slope represents acceleration.</li>
+                    <li>
+                        a = (20 − 0) / 5 = <strong>4 m/s²</strong>.
+                    </li>
+                    <li>
+                        The graph forms a triangle.
+
+                        <div class="formula">
+                            Area = ½ × base × height<br>
+                            = ½ × 5 × 20<br>
+                            = 50 m
+                        </div>
+
+                        Displacement = <strong>50 m</strong>.
+                    </li>
+                </ol>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q13. Negative velocity</strong>
+        <p>
+            An object has a constant velocity of −6 m/s for 10 seconds.
+        </p>
+        <ol type="a">
+            <li>What does the negative sign indicate?</li>
+            <li>Calculate the displacement.</li>
+            <li>Is the object accelerating?</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <ol type="a">
+                    <li>It indicates motion in the negative direction.</li>
+                    <li>
+                        Displacement = velocity × time
+                        = −6 × 10 = <strong>−60 m</strong>.
+                    </li>
+                    <li>
+                        No. Constant velocity means zero acceleration.
+                    </li>
+                </ol>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q14. Interpreting a journey</strong>
+        <p>
+            A runner moves at 4 m/s for 10 seconds, remains stationary
+            for 5 seconds, and then moves at 2 m/s in the same direction
+            for another 10 seconds.
+        </p>
+        <ol type="a">
+            <li>Calculate the distance in the first stage.</li>
+            <li>Calculate the distance in the final stage.</li>
+            <li>Calculate the total distance travelled.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                First stage = 4 × 10 = 40 m.
+
+                <p>Stationary stage = 0 m.</p>
+
+                Final stage = 2 × 10 = 20 m.
+
+                <div class="formula">
+                    Total distance = 40 + 0 + 20<br>
+                    = 60 m
+                </div>
+
+                <strong>Answer: 60 m.</strong>
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="section-d">
+    <h2>Section D – Forces and Free-Body Diagrams</h2>
+    <p class="muted">Total: 16 marks</p>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q15. Calculating weight</strong>
+        <p>
+            An object has a mass of 12 kg. Calculate its weight on Earth.
+            Use g = 9.8 m/s².
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <div class="formula">
+                    Weight = mg<br>
+                    W = 12 × 9.8<br>
+                    W = 117.6 N
+                </div>
+                <strong>Answer: 117.6 N downward.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q16. Resultant force</strong>
+        <p>
+            A box experiences a force of 35 N to the right and
+            a force of 15 N to the left.
+        </p>
+        <ol type="a">
+            <li>Calculate the resultant force.</li>
+            <li>State its direction.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Resultant force = 35 − 15 = 20 N.
+
+                <strong>Answer: 20 N to the right.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q17. Normal contact force</strong>
+        <p>
+            A 5 kg book is resting on a horizontal table.
+            Assume no other vertical forces act on it.
+        </p>
+        <ol type="a">
+            <li>Calculate the weight of the book.</li>
+            <li>Calculate the normal contact force exerted by the table.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Weight = mg = 5 × 9.8 = 49 N downward.
+
+                Since the book is in vertical equilibrium, the normal contact
+                force must balance its weight.
+
+                <strong>Normal contact force = 49 N upward.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q18. Friction</strong>
+        <p>
+            A box is pulled to the right with a force of 50 N.
+            Friction acts to the left with a force of 18 N.
+            The mass of the box is 8 kg.
+        </p>
+        <ol type="a">
+            <li>Calculate the resultant force.</li>
+            <li>Calculate the acceleration.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Resultant force = 50 − 18 = 32 N to the right.
+
+                <div class="formula">
+                    F = ma<br>
+                    a = F / m<br>
+                    a = 32 / 8<br>
+                    a = 4 m/s²
+                </div>
+
+                <strong>Answers: 32 N and 4 m/s² to the right.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q19. Free-body diagram</strong>
+        <p>
+            A box rests on a horizontal surface. It is pulled horizontally
+            to the right but does not move.
+        </p>
+        <ol type="a">
+            <li>Name the four forces acting on the box.</li>
+            <li>Identify the direction of each force.</li>
+            <li>Explain why the box remains stationary.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                The forces are:
+                <ul>
+                    <li>Weight – vertically downward.</li>
+                    <li>Normal contact force – vertically upward.</li>
+                    <li>Applied pulling force – horizontally right.</li>
+                    <li>Static friction – horizontally left.</li>
+                </ul>
+
+                The forces balance in both directions. The resultant force is zero,
+                so the box remains stationary.
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="section-e">
+    <h2>Section E – Newton's Laws of Motion</h2>
+    <p class="muted">Total: 12 marks</p>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q20. Newton's First Law</strong>
+        <p>
+            A passenger moves forward when a moving bus suddenly stops.
+            Explain this observation using Newton's First Law.
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Newton's First Law states that an object remains at rest or
+                continues moving with constant velocity unless acted upon
+                by a resultant external force.
+
+                When the bus stops suddenly, the passenger's body tends to
+                continue moving forward due to inertia.
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q21. Newton's Second Law</strong>
+        <p>
+            A net force of 60 N acts on an object of mass 15 kg.
+            Calculate its acceleration.
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <div class="formula">
+                    F = ma<br>
+                    a = F / m<br>
+                    a = 60 / 15<br>
+                    a = 4 m/s²
+                </div>
+
+                <strong>Answer: 4 m/s².</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q22. Newton's Third Law</strong>
+        <p>
+            A swimmer pushes water backwards and moves forwards.
+            Explain this using Newton's Third Law.
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Newton's Third Law states that when one object exerts a force
+                on another object, the second object exerts an equal and
+                opposite force on the first.
+
+                The swimmer pushes the water backwards. The water exerts an
+                equal and opposite force on the swimmer, pushing the swimmer forwards.
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Q23. Equilibrium</strong>
+        <p>
+            An object is moving at a constant velocity of 8 m/s.
+            What can you conclude about its acceleration and resultant force?
+            Explain your answer.
+        </p>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Constant velocity means velocity is not changing.
+
+                Therefore:
+                <ul>
+                    <li>Acceleration = 0 m/s².</li>
+                    <li>Resultant force = 0 N.</li>
+                </ul>
+
+                This follows from Newton's First and Second Laws.
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="section-f">
+    <h2>Section F – Extended Problem-Solving Challenges</h2>
+    <p class="muted">Total: 12 marks</p>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q24. Emergency braking</strong>
+        <p>
+            A car travels at 25 m/s. The driver applies the brakes and the
+            car decelerates uniformly at 5 m/s².
+        </p>
+        <ol type="a">
+            <li>Calculate the time required to stop.</li>
+            <li>Calculate the stopping distance after the brakes are applied.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 25 m/s, v = 0 m/s, a = −5 m/s².
+
+                <p><strong>(a) Time</strong></p>
+                <div class="formula">
+                    v = u + at<br>
+                    0 = 25 − 5t<br>
+                    t = 5 s
+                </div>
+
+                <p><strong>(b) Distance</strong></p>
+                <div class="formula">
+                    v² = u² + 2as<br>
+                    0 = 25² + 2 × (−5) × s<br>
+                    0 = 625 − 10s<br>
+                    s = 62.5 m
+                </div>
+
+                <strong>Answers: 5 seconds and 62.5 m.</strong>
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q25. Two-stage journey</strong>
+        <p>
+            A vehicle starts from rest and accelerates uniformly at 3 m/s²
+            for 6 seconds. It then continues at the velocity reached for
+            another 10 seconds.
+        </p>
+        <ol type="a">
+            <li>Calculate the velocity after the first 6 seconds.</li>
+            <li>Calculate the distance travelled during acceleration.</li>
+            <li>Calculate the distance travelled at constant velocity.</li>
+            <li>Calculate the total distance travelled.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                Given: u = 0, a = 3 m/s², t = 6 s.
+
+                <p><strong>(a) Final velocity</strong></p>
+                <div class="formula">
+                    v = u + at<br>
+                    v = 0 + 3 × 6<br>
+                    v = 18 m/s
+                </div>
+
+                <p><strong>(b) Distance during acceleration</strong></p>
+                <div class="formula">
+                    s = ut + ½at²<br>
+                    s = 0 + ½ × 3 × 6²<br>
+                    s = 54 m
+                </div>
+
+                <p><strong>(c) Distance at constant velocity</strong></p>
+                <div class="formula">
+                    s = vt<br>
+                    s = 18 × 10<br>
+                    s = 180 m
+                </div>
+
+                <p><strong>(d) Total distance</strong></p>
+                Total distance = 54 + 180 = <strong>234 m</strong>.
+            </div>
+        </details>
+    </div>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Q26. Force, friction and acceleration</strong>
+        <p>
+            A 20 kg box is pulled horizontally with a force of 100 N.
+            Friction opposing the motion is 40 N.
+        </p>
+        <ol type="a">
+            <li>Calculate the resultant horizontal force.</li>
+            <li>Calculate the acceleration of the box.</li>
+            <li>Calculate the weight of the box.</li>
+        </ol>
+
+        <details>
+            <summary>View solution</summary>
+            <div class="solution">
+                <p><strong>(a) Resultant force</strong></p>
+                Resultant force = 100 − 40 = 60 N.
+
+                <p><strong>(b) Acceleration</strong></p>
+                <div class="formula">
+                    F = ma<br>
+                    a = 60 / 20<br>
+                    a = 3 m/s²
+                </div>
+
+                <p><strong>(c) Weight</strong></p>
+                <div class="formula">
+                    W = mg<br>
+                    W = 20 × 9.8<br>
+                    W = 196 N
+                </div>
+
+                <strong>Answers: 60 N, 3 m/s² and 196 N.</strong>
+            </div>
+        </details>
+    </div>
+</section>
+
+<section id="assessment">
+    <h2>Self-Assessment and Score Tracker</h2>
+
+    <p>
+        Enter your marks after completing the worksheet.
+        Use the maximum marks shown for each section.
+    </p>
+
+    <div class="score-box">
+        <p>
+            Section A – Physical Quantities
+            <input type="number" id="scoreA" min="0" max="14" value="0">
+            / 14
+        </p>
+
+        <p>
+            Section B – Kinematics
+            <input type="number" id="scoreB" min="0" max="24" value="0">
+            / 24
+        </p>
+
+        <p>
+            Section C – Motion Graphs
+            <input type="number" id="scoreC" min="0" max="12" value="0">
+            / 12
+        </p>
+
+        <p>
+            Section D – Forces
+            <input type="number" id="scoreD" min="0" max="16" value="0">
+            / 16
+        </p>
+
+        <p>
+            Section E – Newton's Laws
+            <input type="number" id="scoreE" min="0" max="12" value="0">
+            / 12
+        </p>
+
+        <p>
+            Section F – Challenges
+            <input type="number" id="scoreF" min="0" max="12" value="0">
+            / 12
+        </p>
+
+        <button onclick="calculateScore()">Calculate Score</button>
+
+        <h3 id="result">Your score: 0 / 90</h3>
+        <p id="percentage"></p>
+        <p id="feedback"></p>
+    </div>
+
+    <h3>Reflection</h3>
+    <ul>
+        <li>Which topic did you find the most difficult?</li>
+        <li>Did you correctly identify the equations required?</li>
+        <li>Did you include units in every numerical answer?</li>
+        <li>Can you explain Newton's three laws using real-world examples?</li>
+        <li>Which questions should you attempt again?</li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    IB Physics | Class 11 | Mechanics Practice Worksheet 01
+    <br>
+    Learning Resource | openEd Labs
+</footer>
+
+<script>
+function calculateScore() {
+    const sections = [
+        { id: "scoreA", max: 14 },
+        { id: "scoreB", max: 24 },
+        { id: "scoreC", max: 12 },
+        { id: "scoreD", max: 16 },
+        { id: "scoreE", max: 12 },
+        { id: "scoreF", max: 12 }
+    ];
+
+    let total = 0;
+    let maximum = 0;
+
+    for (const section of sections) {
+        const input = document.getElementById(section.id);
+        let value = Number(input.value);
+
+        if (!Number.isFinite(value)) {
+            value = 0;
+        }
+
+        value = Math.max(0, Math.min(section.max, value));
+        input.value = value;
+
+        total += value;
+        maximum += section.max;
+    }
+
+    const percentage = (total / maximum) * 100;
+
+    document.getElementById("result").textContent =
+        `Your score: ${total} / ${maximum}`;
+
+    document.getElementById("percentage").textContent =
+        `Percentage: ${percentage.toFixed(1)}%`;
+
+    let feedback = "";
+
+    if (percentage >= 85) {
+        feedback = "Excellent work! You have demonstrated strong understanding of Mechanics.";
+    } else if (percentage >= 70) {
+        feedback = "Good work! Review the questions where you lost marks.";
+    } else if (percentage >= 50) {
+        feedback = "A reasonable attempt. Revise the key concepts and practise numerical problems.";
+    } else {
+        feedback = "Keep practising. Revisit the session notes and attempt the worksheet again.";
+    }
+
+    document.getElementById("feedback").textContent = feedback;
+}
+</script>
+
+</body>
+</html>
+
